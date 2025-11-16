@@ -1,0 +1,24 @@
+{
+  "name": "electron",
+  "version": "1.0.0",
+  "description": "Tutorial Electron",
+  "homepage": "https://github.com/sergiosilva2023/Electron#readme",
+  "bugs": {
+    "url": "https://github.com/sergiosilva2023/Electron/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sergiosilva2023/Electron.git"
+  },
+  "license": "MIT",
+  "author": "Sérgio Silva",
+  "type": "commonjs",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "electron": "^39.2.1"
+  }
+}
